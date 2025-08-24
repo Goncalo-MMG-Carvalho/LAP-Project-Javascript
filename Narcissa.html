@@ -1,0 +1,72 @@
+<STYLE>
+#canvas-container {
+	width: 100%;
+	text-align:center;
+ }
+
+ body{
+	background-color: #242424;
+	color:white;
+	font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ }
+
+ canvas {
+	display: inline;
+	border:2px solid #000000;
+	background-color: white;
+ }
+</STYLE>
+<HTML>
+
+<!--
+Nercisa!!! HTML
+
+0123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789
+-->
+
+<HEAD>
+<meta charset="UTF-8">
+<title>Linguagens e Ambientes de Programação (2022/2023) [Eng.Inf. - DI/FCT/UNL] - 3º projeto prático (Javascript)</title>
+
+<SCRIPT TYPE="text/javascript" src="Narcissa0.js"></SCRIPT>
+<SCRIPT TYPE="text/javascript" src="Narcissa.js"></SCRIPT>
+
+</HEAD>
+
+
+<BODY onload="onLoad()">
+	<div style= "text-align:center;">
+		<p>
+			<h1>Narcissa</h1>
+			<h3>Authors: 61626 and 61605 </h3></p>
+	</div>
+	<FORM NAME="form1">
+		<div id="canvas-container">
+			<CANVAS id="canvas1" width="1120" height="640">
+				Your browser doesn't support the HTML5 CANVAS tag.
+			</CANVAS>
+				<p>
+					<INPUT TYPE="button" NAME="pause" VALUE="Pause" SIZE=10 OnClick="GameControl.freeze()"> <!--TODO Nao funciona -->
+					<INPUT TYPE="button" NAME="reset" VALUE="Reset" SIZE=10 OnClick="">  <!--TODO Nao funciona -->
+					<INPUT TYPE="button" NAME="Manual" VALUE="Manual Mode" SIZE=10 OnClick="b1()">
+					<INPUT TYPE="button" NAME="Automatic" VALUE="Automatic Mode" SIZE=10 OnClick="b2()">
+				</p>
+		</div>	
+	</FORM>
+
+	<div>
+		<h4>Manual:</h4>
+		<p>
+			'1' - Pause the game. <br>
+			'2' - etc <!-- TODO --> <br>
+			move up    - up arrow or 'I' or 'Q' <br>
+			move down  - down arrow or 'K' or 'A' <br>
+			move left  - left arrow or 'J' or 'O' <br>
+			move right - right arrow or 'L' or 'P' <br>
+		</p>
+	</div>
+</BODY>
+
+</HTML>
+<!-- código inicial de AMD/2023 -->
+<!-- vim:set ts=4 sw=4 et: -->
